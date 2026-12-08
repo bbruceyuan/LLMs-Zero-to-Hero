@@ -57,12 +57,6 @@
 | 激活函数优化| [LLM activate function激活函数的进化之路，从 ReLU，GELU 到 swishGLU](https://bruceyuan.com/llms-zero-to-hero/activate-function-from-relu-gelu-to-swishglu.html) | todo | todo | 
 
 
-## 🤝 Renoise：会规划镜头的 AI Agent + 自由编排的画布
-
-[![Renoise：面向创作者和企业的 AI 内容工作室](assets/renoise.png)](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610)
-
-[Renoise](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610) 是一个把 AI Agent 和画布放在同一个工作台里的 AI 视频、图片创作平台。不会写提示词也没关系：用大白话跟 Renoise Agent 说你想拍什么，它会追问细节、写好提示词、把需求拆成一组镜头，先出角色图再喂给后面每个镜头，保证人物不走样；生成前会列清每条任务的参数和要花多少积分，你确认了才提交。生成结果自动铺在旁边的画布上，想自己控场就直接在画布上连线、改节点，把上一镜的尾帧一键抽出来当下一镜的首帧，改好的节点还能拖回对话让 Agent 接着改。底层可选 Seedance、Kling、GPT Image、Nano Banana 等 29 个顶尖模型。学完大模型原理，不妨来看看一个 Agent 是怎么把多模态模型串成一条创作流水线的。 [去 Renoise 试试](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610)
-
 ## 代码仓库结构
 ```
 ├── chapter01   # 不同章节的学习笔记，最终会形成一本书籍
